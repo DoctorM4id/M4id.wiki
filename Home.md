@@ -21,5 +21,5 @@ The JitPack page shows the exact snippet for each tag. See the [tags](https://gi
 
 **Loader notes**
 
-- **Fabric:** the Kotlin standard library and `kotlinx.serialization` are bundled into the jar. (atleast they should, honestly doesn't seem like it.)
+- **Fabric:** the Kotlin standard library and `kotlinx.serialization` should be bundled into the jar.
 - **NeoForge:** requires [Kotlin for Forge](https://github.com/thedarkcolour/KotlinForForge) at runtime.
