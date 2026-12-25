@@ -10,10 +10,10 @@ repositories {
 
 dependencies {
     // Fabric
-    modImplementation("com.github.DoctorM4id.M4id:1.21.1-fabric:0.1.0-alpha.8")
+    modImplementation("com.github.DoctorM4id.M4id:1.21.1-fabric:<version>")
 
     // NeoForge
-    implementation("com.github.DoctorM4id.M4id:1.21.1-neoforge:0.1.0-alpha.8")
+    implementation("com.github.DoctorM4id.M4id:1.21.1-neoforge:<version>")
 }
 ```
 
